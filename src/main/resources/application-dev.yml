@@ -1,0 +1,11 @@
+# Профиль для разработки — переопределяет параметры из основного application.yml
+spring:
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+logging:
+  level:
+    root: INFO
+    ru.learning.platform: DEBUG
